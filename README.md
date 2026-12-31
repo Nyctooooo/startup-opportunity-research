@@ -143,6 +143,49 @@ Any `null` counts as `0` and sets `founder_fit_incomplete: true`. A low founder 
 
 A `Go to paid test` verdict never means build the full product.
 
+## Installation
+
+Clone the repository into your tool's skills folder. `scripts/score.py` requires **Python 3** (standard library only, no extra packages).
+
+### Antigravity
+- Single project:
+  ```bash
+  git clone https://github.com/Nyctooooo/startup-opportunity-research.git .agents/skills/startup-opportunity-research
+  ```
+- Global (all projects):
+  ```bash
+  git clone https://github.com/Nyctooooo/startup-opportunity-research.git ~/.gemini/config/skills/startup-opportunity-research
+  ```
+
+### Codex
+- Single project:
+  ```bash
+  git clone https://github.com/Nyctooooo/startup-opportunity-research.git .agents/skills/startup-opportunity-research
+  ```
+- Global (all projects):
+  ```bash
+  git clone https://github.com/Nyctooooo/startup-opportunity-research.git ~/.codex/skills/startup-opportunity-research
+  ```
+
+### Claude Code
+- Single project:
+  ```bash
+  git clone https://github.com/Nyctooooo/startup-opportunity-research.git .claude/skills/startup-opportunity-research
+  ```
+- Global (all projects):
+  ```bash
+  git clone https://github.com/Nyctooooo/startup-opportunity-research.git ~/.claude/skills/startup-opportunity-research
+  ```
+
+### Other Tools
+Clone the repository anywhere and instruct the agent to read and follow `SKILL.md`.
+
+### Updating
+From inside the cloned directory:
+```bash
+git pull
+```
+
 ## Usage
 
 ### As an Antigravity Skill
