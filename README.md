@@ -1,6 +1,30 @@
 # startup-opportunity-research
 
+[![Tests](https://github.com/Nyctooooo/startup-opportunity-research/actions/workflows/tests.yml/badge.svg)](https://github.com/Nyctooooo/startup-opportunity-research/actions/workflows/tests.yml)
+![Python](https://img.shields.io/badge/python-3.10%2B-3776AB?logo=python&logoColor=white)
+![Dependencies](https://img.shields.io/badge/dependencies-stdlib%20only-2EA44F)
+![License](https://img.shields.io/badge/license-Non--Commercial-red)
+
 A research-driven, adversarial skill for evaluating whether a startup or small-business idea is worth testing before building anything. It researches, structures evidence, calculates unit economics, runs deterministic scoring via a standard-library Python script, and designs low-cost behavioral validation tests. It advises; the founder decides and acts.
+
+---
+
+## Contents
+
+- [Capabilities](#capabilities)
+- [Boundaries](#boundaries)
+- [Repository Structure](#repository-structure)
+- [Workflow](#workflow)
+- [Depth Limits and Stop Rule](#depth-limits-and-stop-rule)
+- [Evidence Discipline](#evidence-discipline)
+- [Deterministic Scoring](#deterministic-scoring)
+- [Installation](#installation)
+- [Usage](#usage)
+- [Testing](#testing)
+- [Evaluations](#evaluations)
+- [Known Limitations](#known-limitations)
+- [Contributing](#contributing)
+- [License](#license)
 
 ## Capabilities
 
@@ -275,6 +299,10 @@ Coverage includes:
 
 - `scripts/score.py` guarantees arithmetic and verdict-rule consistency, not source quality. The agent remains responsible for assigning ratings, `confidence`, and `blocker` accurately from opened sources.
 - End-to-end fresh-session evaluation runs for `evals/cases.md` are documented but not automated inside this repository.
+
+## Contributing
+
+Contributions are welcome under the terms of the repository license. See [CONTRIBUTING.md](CONTRIBUTING.md) for guidelines and test instructions.
 
 ## License
 
